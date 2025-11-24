@@ -1,0 +1,5 @@
+{
+  "name": "Sky Kid FPV",
+  "description": "A 3D drone flying game for kids using a PS4 gamepad.",
+  "requestFramePermissions": []
+}
